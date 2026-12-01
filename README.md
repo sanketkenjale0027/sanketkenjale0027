@@ -72,6 +72,7 @@
 ### 🐍 Python / Jupyter Notebook Projects
 
 * Blinkit Analysis Dashboard
+* Pizza Sales Analysis Dashboard
 ---
 
 ## 🎯 Career Objective
