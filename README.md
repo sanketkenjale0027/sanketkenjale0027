@@ -63,6 +63,10 @@
 
 * Road Accident Analysis Dashboard
 
+### 🌐 Web Development Projects
+
+* 🎓 Merit List Management System (React | TypeScript | Firebase | Tailwind CSS)
+
 ### 📗 Advanced Excel Projects
 
 * Swiggy Sales Analysis Dashboard
